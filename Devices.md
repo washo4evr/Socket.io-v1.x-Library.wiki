@@ -1,12 +1,12 @@
 #Tested and Working Device List
 
 ##Geekcreit NodeMcu 
-*purchase location : phttp://www.banggood.com/Geekcreit-Doit-NodeMcu-Lua-ESP8266-ESP-12E-WIFI-Development-Board-p-985891.html
-*cost : $9
-*javascript server status : currently works with the provided javascript example server (and the base javascript socket.io as a result)
-*flask-socket.io server status : unkown
-*quirks : none
-*bugs: unkown
++ purchase location : phttp://www.banggood.com/Geekcreit-Doit-NodeMcu-Lua-ESP8266-ESP-12E-WIFI-Development-Board-p-985891.html
++ cost : $9
++ javascript server status : currently works with the provided javascript example server (and the base javascript socket.io as a result)
++ flask-socket.io server status : unkown
++ quirks : none
++ bugs: unkown
 
 
 ##Adafruit Huzzah esp8266
